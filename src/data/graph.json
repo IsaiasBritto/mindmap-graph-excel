@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "data": {
+        "id": "APP",
+        "label": "App Mobile",
+        "type": "canal"
+      }
+    },
+    {
+      "data": {
+        "id": "WEB",
+        "label": "Portal Web",
+        "type": "canal"
+      }
+    },
+    {
+      "data": {
+        "id": "API",
+        "label": "API Gateway",
+        "type": "integracao"
+      }
+    },
+    {
+      "data": {
+        "id": "AUTH",
+        "label": "Auth",
+        "type": "core"
+      }
+    },
+    {
+      "data": {
+        "id": "CRM",
+        "label": "CRM",
+        "type": "core"
+      }
+    },
+    {
+      "data": {
+        "id": "ORDER",
+        "label": "Order Management",
+        "type": "core"
+      }
+    },
+    {
+      "data": {
+        "id": "BILLING",
+        "label": "Billing",
+        "type": "core"
+      }
+    },
+    {
+      "data": {
+        "id": "DB_CLIENTES",
+        "label": "DB Clientes",
+        "type": "dados"
+      }
+    },
+    {
+      "data": {
+        "id": "DB_FIN",
+        "label": "DB Financeiro",
+        "type": "dados"
+      }
+    },
+    {
+      "data": {
+        "id": "PAY_EXT",
+        "label": "Gateway Pagamento",
+        "type": "externo"
+      }
+    },
+    {
+      "data": {
+        "id": "NOTIF",
+        "label": "Serviço Notificação",
+        "type": "externo"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "data": {
+        "source": "APP",
+        "target": "API"
+      }
+    },
+    {
+      "data": {
+        "source": "WEB",
+        "target": "API"
+      }
+    },
+    {
+      "data": {
+        "source": "API",
+        "target": "AUTH"
+      }
+    },
+    {
+      "data": {
+        "source": "API",
+        "target": "CRM"
+      }
+    },
+    {
+      "data": {
+        "source": "API",
+        "target": "ORDER"
+      }
+    },
+    {
+      "data": {
+        "source": "ORDER",
+        "target": "BILLING"
+      }
+    },
+    {
+      "data": {
+        "source": "ORDER",
+        "target": "CRM"
+      }
+    },
+    {
+      "data": {
+        "source": "BILLING",
+        "target": "PAY_EXT"
+      }
+    },
+    {
+      "data": {
+        "source": "BILLING",
+        "target": "DB_FIN"
+      }
+    },
+    {
+      "data": {
+        "source": "CRM",
+        "target": "DB_CLIENTES"
+      }
+    },
+    {
+      "data": {
+        "source": "AUTH",
+        "target": "DB_CLIENTES"
+      }
+    },
+    {
+      "data": {
+        "source": "ORDER",
+        "target": "NOTIF"
+      }
+    }
+  ]
+}
